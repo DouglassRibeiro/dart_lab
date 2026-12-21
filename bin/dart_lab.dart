@@ -1,5 +1,12 @@
-import 'package:dart_lab/dart_lab.dart' as dart_lab;
+import 'package:dart_lab/tarefa.dart';
 
-void main(List<String> arguments) {
-  print('Hello world: ${dart_lab.calculate()}!');
+void main() {
+  final t1 = Tarefa(
+    id: 1,
+    titulo: 'Revisar null safety',
+    prioridade: PrioridadeTarefa.alta,
+  );
+
+
+  print(t1);
 }
